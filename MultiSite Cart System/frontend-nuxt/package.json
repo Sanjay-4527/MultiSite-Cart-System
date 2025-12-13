@@ -1,0 +1,17 @@
+{
+  "name": "frontend-nuxt",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "nuxt dev",
+    "build": "nuxt build",
+    "preview": "nuxt preview"
+  },
+  "dependencies": {
+    "nuxt": "^3.16.0"
+  },
+  "devDependencies": {
+    "@nuxt/ui": "^2.17.0",
+    "@types/node": "^24.10.2"
+  }
+}
